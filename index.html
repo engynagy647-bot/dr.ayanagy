@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Aya Nagy | Premium Nutrition &amp; Wellness in New Cairo</title>
+  <meta name="description" content="Personalized nutrition programs by Dr. Aya Nagy in Fifth Settlement, New Cairo. Explore and compare nutrition packages in EGP, view services and book a consultation.">
+  <meta name="theme-color" content="#344A3D">
+  <meta property="og:title" content="Dr. Aya Nagy | Premium Nutrition & Wellness">
+  <meta property="og:description" content="Personalized nutrition programs designed around your body, your lifestyle and your goals.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Web fonts (need internet). Offline, the site falls back to elegant system fonts automatically. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Shown only when printing the package catalog -->
+  <div class="print-header" aria-hidden="true">
+    <p class="print-brand" data-i18n="brand.name">Dr. Aya Nagy</p>
+    <p class="print-tag" data-i18n="brand.tag">Premium Nutrition &amp; Wellness</p>
+    <p class="print-title" data-i18n="print.title">Nutrition Programs &amp; Services Catalog</p>
+  </div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" data-i18n-attr="aria-label:brand.homeLabel" aria-label="Dr. Aya Nagy, back to top">
+        <span class="brand-mark" aria-hidden="true">AN</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">Dr. Aya Nagy</span>
+          <span class="brand-tag" data-i18n="brand.tag">Premium Nutrition &amp; Wellness</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" data-i18n-attr="aria-label:nav.label" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#packages" data-i18n="nav.packages">Packages</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#compare" data-i18n="nav.compare">Compare</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch to Arabic">
+          <span class="lang-opt" data-l="en">EN</span>
+          <span class="lang-opt" data-l="ar" lang="ar">العربية</span>
+        </button>
+        <a href="#contact" class="btn btn-dark btn-small nav-cta" data-i18n="nav.book">Book a Consultation</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="sr-only" data-i18n="nav.menu">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">Fifth Settlement · New Cairo</p>
+          <h1 class="hero-title reveal" id="hero-title">
+            <span class="line" data-i18n="hero.t1">Your Health.</span>
+            <span class="line" data-i18n="hero.t2">Your Balance.</span>
+            <span class="line accent" data-i18n="hero.t3">Your Best Self.</span>
+          </h1>
+          <p class="hero-sub reveal" data-i18n="hero.sub">Personalized nutrition programs designed around your body, your lifestyle, and your goals.</p>
+          <div class="hero-ctas reveal">
+            <a href="#packages" class="btn btn-dark" data-i18n="hero.cta1">Explore Packages</a>
+            <a href="#contact" class="btn btn-outline" data-i18n="hero.cta2">Book a Consultation</a>
+          </div>
+          <dl class="hero-facts reveal">
+            <div><dt>4</dt><dd data-i18n="hero.f1">Signature programs</dd></div>
+            <div><dt data-i18n="hero.f2v">1–6</dt><dd data-i18n="hero.f2">Months of guided care</dd></div>
+            <div><dt>1:1</dt><dd data-i18n="hero.f3">Personal follow-up</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <figure class="arch">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=1100&amp;q=80"
+                 onerror="this.onerror=null;this.src='assets/hero-fallback.svg';"
+                 data-i18n-attr="alt:img.hero"
+                 alt="Balanced, colourful healthy meals arranged on a table" width="1000" height="1250" fetchpriority="high">
+          </figure>
+          <div class="hero-note">
+            <span class="hero-note-kicker" data-i18n="hero.noteK">Inside the gym</span>
+            <span class="hero-note-text" data-i18n="hero.noteT">Nutrition that works with your training, not against it.</span>
+          </div>
+          <img class="botanical botanical-hero" src="assets/botanical.svg" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <figure class="portrait">
+            <!-- Replace CONFIG.photo in script.js to show Dr. Aya's real photo -->
+            <img id="dr-photo" src="assets/dr-aya-placeholder.svg" data-i18n-attr="alt:img.portrait" alt="Portrait of Dr. Aya Nagy" width="800" height="1000" loading="lazy">
+          </figure>
+          <p class="portrait-caption"><span data-i18n="brand.name">Dr. Aya Nagy</span> <span class="dot" aria-hidden="true">·</span> <span data-i18n="about.role">Nutrition Specialist</span></p>
+        </div>
+
+        <div class="about-copy">
+          <p class="section-label reveal"><span class="num">01</span><span data-i18n="about.label">About Dr. Aya</span></p>
+          <h2 class="section-title reveal" id="about-title" data-i18n="about.title">Meet Your Nutrition Specialist</h2>
+          <p class="lead reveal" data-i18n="about.lead">Dr. Aya Nagy provides personalized nutrition guidance and wellness programs for clients who want a clear, professional and sustainable approach to their health.</p>
+          <p class="reveal" data-i18n="about.p2">Working from inside the gym, she builds every plan around the individual: their body, their routine, their training and their goals. The focus is on changes you can keep, supported by measured progress and regular, personal follow-up.</p>
+          <p class="bio-extra reveal" id="bio-extra" hidden></p>
+
+          <ul class="focus-list reveal">
+            <li data-i18n="about.f1">Individualized nutrition planning</li>
+            <li data-i18n="about.f2">Sustainable lifestyle changes</li>
+            <li data-i18n="about.f3">Body composition goals</li>
+            <li data-i18n="about.f4">Sports and fitness nutrition</li>
+            <li data-i18n="about.f5">Personalized follow-up</li>
+          </ul>
+
+          <div class="credentials reveal">
+            <h3 data-i18n="about.credTitle">Qualifications &amp; credentials</h3>
+            <ul id="credentials-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="container approach">
+        <h3 class="approach-title reveal" data-i18n="approach.title">The approach</h3>
+        <ol class="approach-steps">
+          <li class="reveal"><span class="step-num">01</span><h4 data-i18n="approach.s1t">Assess</h4><p data-i18n="approach.s1">A full picture first: your health background, routine, training and body composition.</p></li>
+          <li class="reveal"><span class="step-num">02</span><h4 data-i18n="approach.s2t">Personalize</h4><p data-i18n="approach.s2">A plan built around your targets, food preferences and the way your week actually runs.</p></li>
+          <li class="reveal"><span class="step-num">03</span><h4 data-i18n="approach.s3t">Follow through</h4><p data-i18n="approach.s3">Regular follow-up and considered adjustments keep the plan working as you progress.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== PACKAGES ===================== -->
+    <section class="section packages" id="packages" aria-labelledby="packages-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-label reveal"><span class="num">02</span><span data-i18n="pkg.label">Nutrition Packages</span></p>
+            <h2 class="section-title reveal" id="packages-title" data-i18n="pkg.title">Programs designed around you</h2>
+          </div>
+          <div class="section-head-side reveal">
+            <p data-i18n="pkg.intro">Four structured programs, from a focused one-month start to a six-month lifestyle experience. All prices are in Egyptian Pounds.</p>
+            <button type="button" class="btn btn-text print-btn" data-print>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/><path d="M6 14h12v7H6z"/></svg>
+              <span data-i18n="pkg.print">Print / Save catalog as PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="packages-grid" id="packages-grid"></div>
+
+        <aside class="notice reveal" data-i18n-attr="aria-label:pkg.noticeLabel" aria-label="Important package information">
+          <p class="notice-title" data-i18n="pkg.noticeTitle">Good to know</p>
+          <ul>
+            <li data-i18n="pkg.n1">Follow-up communication takes place during agreed working hours. Packages do not include unlimited consultations or unlimited messaging.</li>
+            <li data-i18n="pkg.n2">Results vary from person to person, depending on individual needs, health status and consistency. No specific weight-loss result is promised.</li>
+            <li data-i18n="pkg.n3">Nutrition guidance complements, and does not replace, care from your physician.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-label reveal"><span class="num">03</span><span data-i18n="svc.label">Services</span></p>
+            <h2 class="section-title reveal" id="services-title" data-i18n="svc.title">Individual nutrition services</h2>
+          </div>
+          <p class="section-head-side reveal" data-i18n="svc.intro">Every service can stand on its own or form part of a program. Each one starts from a professional assessment of your needs.</p>
+        </div>
+
+        <ol class="services-list" id="services-grid"></ol>
+
+        <div class="standalone reveal">
+          <div class="standalone-item">
+            <p class="standalone-name" data-i18n="svc.consult">Initial consultation</p>
+            <p class="standalone-price" id="price-consultation"></p>
+          </div>
+          <div class="standalone-item">
+            <p class="standalone-name" data-i18n="svc.followup">Follow-up session</p>
+            <p class="standalone-price" id="price-followup"></p>
+          </div>
+          <p class="standalone-note" data-i18n="svc.note">Standalone services are subject to professional assessment and availability.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDITORIAL BAND ===================== -->
+    <section class="band" aria-hidden="false">
+      <img class="band-img" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=1800&amp;q=75"
+           onerror="this.onerror=null;this.src='assets/band-fallback.svg';"
+           alt="" loading="lazy" width="1600" height="900">
+      <div class="band-overlay"></div>
+      <div class="container band-inner">
+        <p class="band-quote reveal" data-i18n="band.text">Good nutrition should fit your life, not the other way around.</p>
+      </div>
+    </section>
+
+    <!-- ===================== COMPARISON ===================== -->
+    <section class="section compare" id="compare" aria-labelledby="compare-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-label reveal"><span class="num">04</span><span data-i18n="cmp.label">Package Comparison</span></p>
+            <h2 class="section-title reveal" id="compare-title" data-i18n="cmp.title">Compare side by side</h2>
+          </div>
+          <p class="section-head-side reveal" data-i18n="cmp.intro">Select a package to bring it into focus. Everything is listed in Egyptian Pounds.</p>
+        </div>
+
+        <div class="compare-controls reveal" role="group" data-i18n-attr="aria-label:cmp.chipsLabel" aria-label="Highlight a package">
+          <div class="chips" id="compare-chips"></div>
+        </div>
+
+        <p class="scroll-hint" data-i18n="cmp.hint">Swipe sideways to see all packages</p>
+        <div class="table-wrap reveal" id="compare-wrap" tabindex="0" data-i18n-attr="aria-label:cmp.tableLabel" aria-label="Package comparison table, scrollable">
+          <table class="compare-table" id="compare-table"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="section-label reveal"><span class="num">05</span><span data-i18n="faq.label">FAQ</span></p>
+          <h2 class="section-title reveal" id="faq-title" data-i18n="faq.title">Questions, answered</h2>
+          <p class="reveal" data-i18n="faq.intro">If you don't see your question here, send a message and Dr. Aya's team will reply during working hours.</p>
+          <img class="botanical botanical-faq" src="assets/botanical.svg" alt="" aria-hidden="true">
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <p class="section-label light reveal"><span class="num">06</span><span data-i18n="contact.label">Contact &amp; Booking</span></p>
+            <h2 class="section-title reveal" id="contact-title" data-i18n="contact.title">Begin with a conversation</h2>
+            <p class="reveal" data-i18n="contact.intro">Book an initial consultation or ask about any package. Dr. Aya will help you choose the program that suits your goals.</p>
+            <div class="contact-ctas reveal">
+              <a class="btn btn-light wa-btn" data-wa="consultation" href="#contact">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+                <span data-i18n="contact.wa">Book via WhatsApp</span>
+              </a>
+              <a class="btn btn-outline-light ig-btn" href="#contact">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                <span data-i18n="contact.igBtn">Follow on Instagram</span>
+              </a>
+            </div>
+            <p class="wa-status" id="wa-status" role="status"></p>
+          </div>
+
+          <dl class="contact-details">
+            <div class="detail">
+              <dt data-i18n="contact.whatsapp">WhatsApp</dt>
+              <dd id="detail-whatsapp"></dd>
+            </div>
+            <div class="detail">
+              <dt data-i18n="contact.instagram">Instagram</dt>
+              <dd id="detail-instagram"></dd>
+            </div>
+            <div class="detail">
+              <dt data-i18n="contact.location">Location</dt>
+              <dd id="detail-location"></dd>
+            </div>
+            <div class="detail">
+              <dt data-i18n="contact.availability">Booking availability</dt>
+              <dd id="detail-availability"></dd>
+            </div>
+          </dl>
+          <img class="botanical botanical-contact" src="assets/botanical.svg" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name" data-i18n="brand.name">Dr. Aya Nagy</p>
+        <p class="footer-tag" data-i18n="brand.tag">Premium Nutrition &amp; Wellness</p>
+        <p class="footer-place" data-i18n="footer.place">Fifth Settlement, New Cairo, Egypt</p>
+      </div>
+      <nav class="footer-nav" data-i18n-attr="aria-label:footer.navLabel" aria-label="Footer navigation">
+        <p class="footer-head" data-i18n="footer.explore">Explore</p>
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#packages" data-i18n="nav.packages">Packages</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#compare" data-i18n="nav.compare">Compare</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <p class="footer-head" data-i18n="footer.contact">Contact</p>
+        <ul id="footer-contact-list"></ul>
+      </div>
+      <div class="footer-lang">
+        <p class="footer-head" data-i18n="footer.language">Language</p>
+        <button class="lang-toggle lang-toggle-footer" type="button" data-lang-toggle aria-label="Switch to Arabic">
+          <span class="lang-opt" data-l="en">EN</span>
+          <span class="lang-opt" data-l="ar" lang="ar">العربية</span>
+        </button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> <span data-i18n="brand.name">Dr. Aya Nagy</span>. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <a href="#home" class="to-top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="noscript">Please enable JavaScript to view the packages, comparison and language switch.</p></noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
